@@ -9,6 +9,12 @@
       "photos": [],
       "subcollections": [
         {
+          "slug": "reale",
+          "title": "Reale",
+          "cover": 86,
+          "photos": [86, 87, 88, 89, 90]
+        },
+        {
           "slug": "ape-drums-for-solara-sounds",
           "title": "Ape Drums for Solara Sounds",
           "cover": 68,

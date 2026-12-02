@@ -16,7 +16,7 @@
     var root = document.querySelector('[data-home-slideshow]');
     if (!root) return;
 
-    var photoIds = [29, 5, 52, 2, 22, 1, 78];
+    var photoIds = [29, 5, 52, 2, 22, 86, 78];
     var intervalMs = parseInt(root.getAttribute('data-interval'), 10) || 2500;
     var layerA = root.querySelector('.home-slideshow__layer--a');
     var layerB = root.querySelector('.home-slideshow__layer--b');
